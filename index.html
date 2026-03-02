@@ -1,0 +1,924 @@
+﻿<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <!--
+    ╔═══════════════════════════════════════════════════════════════╗
+    ║ 📍 PORTFOLIO - CRÉATEUR DE SITES WEB                          ║
+    ║ 🎨 Design: Moderne, professionnel, conversion-focused         ║
+    ║ ✏️ Personnaliser: Couleurs dans style.css, textes ci-dessous  ║
+    ╚═══════════════════════════════════════════════════════════════╝
+    -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Création de sites web professionnels pour entreprises. +50 clients satisfaits. Sites livrés en 7 jours. Devis gratuit.">
+    
+    <!-- Open Graph -->
+    <meta property="og:title" content="Yahya DIARRA - Créateur de Sites Web">
+    <meta property="og:description" content="Je crée des sites web qui génèrent des clients. +50 projets réalisés.">
+    <meta property="og:image" content="assets/images/og-image.jpg">
+    <meta property="og:type" content="website">
+    
+    <title>Création de Sites Web & SEO</title>
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    
+    <!-- Icons -->
+     <link rel="icon" type="image/x-icon" href="favicon.ico">
+
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <!--
+    ╔═══════════════════════════════════════════════════════════════╗
+    ║ 📍 NAVIGATION                                                  ║
+    ╚═══════════════════════════════════════════════════════════════╝
+    -->
+    <header class="header" id="header">
+        <nav class="nav container">
+            <a href="#" class="nav__logo">
+                <span class="nav__logo-name">Yahya DIARRA</span>
+                <span class="nav__logo-title">Web Designer</span>
+            </a>
+            
+            <ul class="nav__menu" id="nav-menu">
+                <li><a href="#projets" class="nav__link">Projets</a></li>
+                <li><a href="#services" class="nav__link">Services</a></li>
+                <li><a href="#temoignages" class="nav__link">Avis</a></li>
+                <li><a href="#apropos" class="nav__link">À propos</a></li>
+            </ul>
+            
+            <a href="#contact" class="nav__cta">
+                <span>Demander un devis</span>
+                <i data-lucide="arrow-right"></i>
+            </a>
+            
+            <button class="nav__toggle" id="nav-toggle" aria-label="Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </nav>
+    </header>
+
+    <main>
+        <!--
+        ╔═══════════════════════════════════════════════════════════════╗
+        ║ 📍 HERO SECTION                                               ║
+        ║ 🎨 Impact immédiat, proposition de valeur claire              ║
+        ╚═══════════════════════════════════════════════════════════════╝
+        -->
+        <section class="hero" id="hero">
+            <div class="container hero__container">
+                <div class="hero__content">
+                    <!-- Badge de crédibilité -->
+                    <div class="hero__badge">
+                        <span class="hero__badge-icon">⭐</span>
+                        <span>Disponible pour nouveaux projets</span>
+                    </div>
+                    
+                    <!-- Titre principal -->
+                    <h1 class="hero__title">
+                        Je crée des sites web et applications qui 
+                        <span class="hero__title-highlight">génèrent des clients</span>
+                    </h1>
+                    
+                    <!-- Sous-titre -->
+                    <p class="hero__subtitle">
+                        Sites professionnels, modernes et optimisés pour convertir 
+                        vos visiteurs en clients. Livré en 7 jours.
+                    </p>
+                    
+                    <!-- CTA -->
+                    <div class="hero__actions">
+                        <a href="#contact" class="btn btn--primary btn--lg">
+                            <i data-lucide="message-circle"></i>
+                            <span>Discutons de votre projet</span>
+                        </a>
+                        <a href="#projets" class="btn btn--outline btn--lg">
+                            <span>Voir mes réalisations</span>
+                            <i data-lucide="arrow-down"></i>
+                        </a>
+                    </div>
+                    
+                    <!-- Stats rapides -->
+                    <div class="hero__stats">
+                        <div class="hero__stat">
+                            <span class="hero__stat-number">10+</span>
+                            <span class="hero__stat-label">Projets livrés</span>
+                        </div>
+                        <div class="hero__stat">
+                            <span class="hero__stat-number">98%</span>
+                            <span class="hero__stat-label">Clients satisfaits</span>
+                        </div>
+                        <div class="hero__stat">
+                            <span class="hero__stat-number">7j</span>
+                            <span class="hero__stat-label">Délai moyen</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Image / Mockup -->
+                <div class="hero__visual">
+                    <div class="hero__mockup">
+                        <img src="assets/images/mockup-hero.png" 
+                             alt="Exemple de site web créé">
+                        <div class="hero__mockup-badge">
+                            <span>Dernier projet</span>
+                        </div>
+                    </div>
+                    <!-- Éléments décoratifs -->
+                    <div class="hero__shapes">
+                        <div class="shape shape--1"></div>
+                        <div class="shape shape--2"></div>
+                        <div class="shape shape--3"></div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Clients / Logos -->
+            <!-- <div class="hero__clients">
+                <p>Ils m'ont fait confiance :</p>
+                <div class="hero__clients-logos">
+                    <img src="assets/images/logo-client-1.png" alt="Client 1">
+                    <img src="assets/images/logo-client-2.png" alt="Client 2">
+                    <img src="assets/images/logo-client-3.png" alt="Client 3">
+                    <img src="assets/images/logo-client-4.png" alt="Client 4">
+                    <img src="assets/images/logo-client-5.png" alt="Client 5">
+                </div>
+            </div> -->
+        </section>
+
+        <!--
+        ╔═══════════════════════════════════════════════════════════════╗
+        ║ 📍 PROJETS / PORTFOLIO                                        ║
+        ║ 🎨 Grille de projets avec filtres et hover effects           ║
+        ╚═══════════════════════════════════════════════════════════════╝
+        -->
+
+
+
+                <!-- 📍 PROJETS / PORTFOLIO -->
+        <section class="projects" id="projets">
+            <div class="container">
+                <!-- Header de section -->
+                <div class="section-header">
+                    <span class="section__tag">Portfolio</span>
+                    <h2 class="section__title">Mes dernières réalisations</h2>
+                    <p class="section__desc">
+                        Découvrez les sites web que j'ai créés. Chaque projet est unique et adapté aux besoins spécifiques de mes clients.
+                    </p>
+                </div>
+                
+                <!-- Filtres (Fonctionnels grâce au JS) -->
+                <div class="projects__filters">
+                    <button class="projects__filter active" data-filter="all">
+                        Tous
+                        <span class="projects__filter-count">6</span>
+                    </button>
+                    <button class="projects__filter" data-filter="restaurant">
+                        Restaurant
+                        <span class="projects__filter-count">2</span>
+                    </button>
+                    <button class="projects__filter" data-filter="commerce">
+                        Commerce
+                        <span class="projects__filter-count">1</span>
+                    </button>
+                    <button class="projects__filter" data-filter="sante">
+                        Santé
+                        <span class="projects__filter-count">2</span>
+                    </button>
+                    <button class="projects__filter" data-filter="service">
+                        Services
+                        <span class="projects__filter-count">1</span>
+                    </button>
+                </div>
+                
+                <!-- Grille de projets -->
+                <div class="projects__grid">
+                    
+                    <!-- PROJET 1 : Restaurant -->
+                    <article class="project-card" data-category="restaurant">
+                        <div class="project-card__image">
+                            <!-- Image fictive -->
+                            <img src="assets/images/projet-restaurant-1.jpg" 
+                                 alt="Site web Restaurant Le Gourmet"
+                                 loading="lazy">
+                            <div class="project-card__overlay">
+                                <!-- Lien temporaire -->
+                                <a href="projet-restaurant-1.html" class="project-card__btn">
+                                    <span>Voir le projet</span>
+                                    <i data-lucide="arrow-right"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="project-card__content">
+                            <span class="project-card__category">Restaurant</span>
+                            <h3 class="project-card__title">Restaurant Le Gourmet</h3>
+                            <p class="project-card__desc">
+                                Site vitrine avec réservation en ligne
+                            </p>
+                            <div class="project-card__results">
+                                <div class="project-card__result">
+                                    <i data-lucide="trending-up"></i>
+                                    <span>+180% de réservations</span>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                    
+                    <!-- PROJET 2 : Dentiste (Vedette) -->
+                    <article class="project-card project-card--featured" data-category="sante">
+                        <div class="project-card__badge">⭐ Projet vedette</div>
+                        <div class="project-card__image">
+                            <img src="assets/images/projet-dentiste-1.jpg" 
+                                 alt="Site web Cabinet Dentaire Martin"
+                                 loading="lazy">
+                            <div class="project-card__overlay">
+                                <a href="projet-dentiste-1.html" class="project-card__btn">
+                                    <span>Voir le projet</span>
+                                    <i data-lucide="arrow-right"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="project-card__content">
+                            <span class="project-card__category">Santé</span>
+                            <h3 class="project-card__title">Cabinet Dentaire Martin</h3>
+                            <p class="project-card__desc">
+                                Site premium avec prise de RDV en ligne
+                            </p>
+                            <div class="project-card__results">
+                                <div class="project-card__result">
+                                    <i data-lucide="calendar"></i>
+                                    <span>50 RDV/mois via le site</span>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                    
+                    <!-- PROJET 3 : Boutique -->
+                    <article class="project-card" data-category="commerce">
+                        <div class="project-card__image">
+                            <img src="assets/images/sac.jpg" 
+                                 alt="Site web Boutique Mode Élégance"
+                                 loading="lazy">
+                            <div class="project-card__overlay">
+                                <a href="projet-boutique-1.html" class="project-card__btn">
+                                    <span>Voir le projet</span>
+                                    <i data-lucide="arrow-right"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="project-card__content">
+                            <span class="project-card__category">Commerce</span>
+                            <h3 class="project-card__title">Boutique Élégance</h3>
+                            <p class="project-card__desc">
+                                Vitrine + catalogue produits
+                            </p>
+                            <div class="project-card__results">
+                                <div class="project-card__result">
+                                    <i data-lucide="users"></i>
+                                    <span>+120% de visites</span>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                    
+                    <!-- PROJET 4 : Coach -->
+                    <article class="project-card" data-category="service">
+                        <div class="project-card__image">
+                            <img src="assets/images/projet-coach-1.jpg" 
+                                 alt="Site web Coach Sophie"
+                                 loading="lazy">
+                            <div class="project-card__overlay">
+                                <a href="projet-coach-1.html" class="project-card__btn">
+                                    <span>Voir le projet</span>
+                                    <i data-lucide="arrow-right"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="project-card__content">
+                            <span class="project-card__category">Services</span>
+                            <h3 class="project-card__title">Coach Sophie</h3>
+                            <p class="project-card__desc">
+                                Site personnel avec booking
+                            </p>
+                            <div class="project-card__results">
+                                <div class="project-card__result">
+                                    <i data-lucide="phone"></i>
+                                    <span>15 leads/mois</span>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                    
+                    <!-- PROJET 5 : Pizzeria -->
+                    <article class="project-card" data-category="restaurant">
+                        <div class="project-card__image">
+                            <img src="assets/images/projet-pizzeria-1.jpg" 
+                                 alt="Site web Pizzeria Napoli"
+                                 loading="lazy">
+                            <div class="project-card__overlay">
+                                <a href="projet-pizzeria-1.html" class="project-card__btn">
+                                    <span>Voir le projet</span>
+                                    <i data-lucide="arrow-right"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="project-card__content">
+                            <span class="project-card__category">Restaurant</span>
+                            <h3 class="project-card__title">Pizzeria Napoli</h3>
+                            <p class="project-card__desc">
+                                Menu en ligne + commande
+                            </p>
+                            <div class="project-card__results">
+                                <div class="project-card__result">
+                                    <i data-lucide="shopping-bag"></i>
+                                    <span>30% commandes en ligne</span>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                    
+                    <!-- PROJET 6 : Kiné -->
+                    <article class="project-card" data-category="sante">
+                        <div class="project-card__image">
+                            <img src="assets/images/projet-kine-1.jpg" 
+                                 alt="Site web Cabinet Kiné Plus"
+                                 loading="lazy">
+                            <div class="project-card__overlay">
+                                <a href="projet-kine-1.html" class="project-card__btn">
+                                    <span>Voir le projet</span>
+                                    <i data-lucide="arrow-right"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="project-card__content">
+                            <span class="project-card__category">Santé</span>
+                            <h3 class="project-card__title">Cabinet Kiné Plus</h3>
+                            <p class="project-card__desc">
+                                Présentation services + RDV
+                            </p>
+                            <div class="project-card__results">
+                                <div class="project-card__result">
+                                    <i data-lucide="star"></i>
+                                    <span>4.9/5 satisfaction</span>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                    
+                </div>
+                
+                <!-- CTA "Votre projet ici" -->
+                <div class="projects__more">
+                    <a href="#contact" class="btn btn--primary">
+                        <span>Votre projet pourrait être ici</span>
+                        <i data-lucide="arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+
+        <!--
+        ╔═══════════════════════════════════════════════════════════════╗
+        ║ 📍 AVANT / APRÈS (Transformation)                             ║
+        ║ 🎨 Slider comparatif pour montrer l'impact                    ║
+        ╚═══════════════════════════════════════════════════════════════╝
+        -->
+        <section class="transformation" id="transformation">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section__tag">Transformation</span>
+                    <h2 class="section__title">Avant / Après</h2>
+                    <p class="section__desc">
+                        Voyez la différence qu'un site professionnel peut faire
+                    </p>
+                </div>
+                
+                <div class="transformation__slider">
+                    <!-- Slide 1 -->
+                    <div class="transformation__slide">
+                        <div class="transformation__comparison">
+                            <div class="transformation__before">
+                                <span class="transformation__label">Avant</span>
+                                <img src="assets/images/avant-1.jpg" alt="Site avant refonte">
+                                <ul class="transformation__problems">
+                                    <li><i data-lucide="x"></i> Design daté (2015)</li>
+                                    <li><i data-lucide="x"></i> Pas responsive</li>
+                                    <li><i data-lucide="x"></i> 0 contact/mois</li>
+                                </ul>
+                            </div>
+                            <div class="transformation__arrow">
+                                <i data-lucide="arrow-right"></i>
+                            </div>
+                            <div class="transformation__after">
+                                <span class="transformation__label">Après</span>
+                                <img src="assets/images/apres-1.jpg" alt="Site après refonte">
+                                <ul class="transformation__solutions">
+                                    <li><i data-lucide="check"></i> Design moderne 2026</li>
+                                    <li><i data-lucide="check"></i> 100% responsive</li>
+                                    <li><i data-lucide="check"></i> 25 contacts/mois</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="transformation__client">
+                            <img src="assets/images/avatar-client-1.jpg" alt="Photo client">
+                            <div>
+                                <strong>Jean Dupont</strong>
+                                <span>Restaurant Le Gourmet</span>
+                            </div>
+                            <blockquote>
+                                "Mon téléphone n'arrête plus de sonner depuis le nouveau site !"
+                            </blockquote>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!--
+        ╔═══════════════════════════════════════════════════════════════╗
+        ║ 📍 SERVICES                                                    ║
+        ╚═══════════════════════════════════════════════════════════════╝
+        -->
+        <!-- 📍 SERVICES -->
+        <section class="services" id="services">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section__tag">Services</span>
+                    <h2 class="section__title">Ce que je propose</h2>
+                    <p class="section__desc">Des solutions adaptées à chaque étape de votre croissance.</p>
+                </div>
+                
+                <div class="services__grid">
+                    
+                    <!-- OFFRE 1 : VITRINE (STARTER) -->
+                    <div class="service-card">
+                        <div class="service-card__icon">
+                            <i data-lucide="layout"></i>
+                        </div>
+                        <h3 class="service-card__title">Site Vitrine</h3>
+                        <p class="service-card__desc">
+                            Idéal pour démarrer et présenter votre activité simplement.
+                        </p>
+                        
+                        <!-- Liste des fonctionnalités -->
+                        <ul class="service-card__features">
+                            <li><i data-lucide="check"></i> Design pro (Template)</li>
+                            <li><i data-lucide="check"></i> Responsive mobile</li>
+                            <li><i data-lucide="check"></i> Formulaire de contact</li>
+                            <li><i data-lucide="check"></i> Hébergement inclus</li>
+                        </ul>
+                        
+                        <div class="service-card__price">
+                            <span class="service-card__price-from">À partir de</span>
+                            <span class="service-card__price-amount">499€</span>
+                        </div>
+                        <a href="#contact" class="service-card__cta">
+                            Demander un devis
+                            <i data-lucide="arrow-right"></i>
+                        </a>
+                    </div>
+                    
+                    <!-- OFFRE 2 : BUSINESS (Celle qu'on veut vendre) -->
+                    <div class="service-card service-card--featured">
+                        <div class="service-card__badge">⭐ Populaire</div>
+                        <div class="service-card__icon">
+                            <i data-lucide="rocket"></i>
+                        </div>
+                        <h3 class="service-card__title">Site Business</h3>
+                        <p class="service-card__desc">
+                            Site complet optimisé pour convertir vos visiteurs en clients.
+                        </p>
+                        
+                        <ul class="service-card__features">
+                            <li><i data-lucide="check"></i> <strong>Design sur mesure</strong></li>
+                            <li><i data-lucide="check"></i> SEO (Google)</li>
+                            <li><i data-lucide="check"></i> Témoignages & Galerie</li>
+                            <li><i data-lucide="check"></i> Formation incluse</li>
+                        </ul>
+                        
+                        <div class="service-card__price">
+                            <span class="service-card__price-amount">1.299€</span>
+                        </div>
+                        <a href="#contact" class="service-card__cta">
+                            Choisir cette offre
+                            <i data-lucide="arrow-right"></i>
+                        </a>
+                    </div>
+                    
+                    <!-- OFFRE 3 : PREMIUM -->
+                    <div class="service-card">
+                        <div class="service-card__icon">
+                            <i data-lucide="crown"></i>
+                        </div>
+                        <h3 class="service-card__title">Site Premium</h3>
+                        <p class="service-card__desc">
+                            Solution complète avec fonctionnalités avancées.
+                        </p>
+                        
+                        <ul class="service-card__features">
+                            <li><i data-lucide="check"></i> Tout de Business +</li>
+                            <li><i data-lucide="check"></i> Multi-pages</li>
+                            <li><i data-lucide="check"></i> Chatbot / Réservation</li>
+                            <li><i data-lucide="check"></i> Support prioritaire</li>
+                        </ul>
+                        
+                        <div class="service-card__price">
+                            <span class="service-card__price-from">À partir de</span>
+                            <span class="service-card__price-amount">2.999€</span>
+                        </div>
+                        <a href="#contact" class="service-card__cta">
+                            Demander un devis
+                            <i data-lucide="arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!--
+        ╔═══════════════════════════════════════════════════════════════╗
+        ║ 📍 PROCESSUS                                                   ║
+        ╚═══════════════════════════════════════════════════════════════╝
+        -->
+        <!-- 📍 PROCESSUS (Comment ça marche) -->
+        <section class="process" id="processus">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section__tag">Méthodologie</span>
+                    <h2 class="section__title">Votre site en 4 étapes simples</h2>
+                    <p class="section__desc">Un processus clair et transparent, de la prise de contact à la mise en ligne.</p>
+                </div>
+                
+                <div class="process__timeline">
+                    
+                    <!-- ÉTAPE 1 -->
+                    <div class="process__step">
+                        <div class="process__step-number">1</div>
+                        <div class="process__step-content">
+                            <h3>Échange & Devis</h3>
+                            <p>On discute de votre projet (téléphone ou visio). Je vous envoie une proposition chiffrée sous 24h.</p>
+                            <span class="process__step-time">Jour 1</span>
+                        </div>
+                    </div>
+                    
+                    <!-- ÉTAPE 2 -->
+                    <div class="process__step">
+                        <div class="process__step-number">2</div>
+                        <div class="process__step-content">
+                            <h3>Contenus & Brief</h3>
+                            <p>Vous m'envoyez vos textes et images via un formulaire simple. Je commence le design immédiatement.</p>
+                            <span class="process__step-time">Jours 2-3</span>
+                        </div>
+                    </div>
+                    
+                    <!-- ÉTAPE 3 -->
+                    <div class="process__step">
+                        <div class="process__step-number">3</div>
+                        <div class="process__step-content">
+                            <h3>Création & Validation</h3>
+                            <p>Je développe votre site. Je vous envoie un lien privé pour voir le résultat et demander des modifications.</p>
+                            <span class="process__step-time">Jours 4-6</span>
+                        </div>
+                    </div>
+                    
+                    <!-- ÉTAPE 4 -->
+                    <div class="process__step">
+                        <div class="process__step-number">4</div>
+                        <div class="process__step-content">
+                            <h3>Livraison & Formation</h3>
+                            <p>Mise en ligne officielle ! Je vous forme (vidéo) pour que vous puissiez modifier les textes vous-même.</p>
+                            <span class="process__step-time">Jour 7</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!--
+        ╔═══════════════════════════════════════════════════════════════╗
+        ║ 📍 TÉMOIGNAGES                                                ║
+        ╚═══════════════════════════════════════════════════════════════╝
+        -->
+        <!-- 📍 TÉMOIGNAGES -->
+        <section class="testimonials" id="temoignages">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section__tag">Avis Clients</span>
+                    <h2 class="section__title">Ce qu'ils disent de mon travail</h2>
+                    <p class="section__desc">La satisfaction de mes clients est ma priorité absolue.</p>
+                </div>
+                
+                <div class="testimonials__grid">
+                    
+                    <!-- AVIS 1 : Profil "Coach/Indépendant" -->
+                    <div class="testimonial-card">
+                        <div class="testimonial-card__rating">⭐⭐⭐⭐⭐</div>
+                        <blockquote class="testimonial-card__quote">
+                            "Travail exceptionnel ! Mon site est magnifique et je reçois 
+                            maintenant des demandes chaque semaine. Yahya a su capter 
+                            exactement l'esprit que je voulais."
+                        </blockquote>
+                        <div class="testimonial-card__author">
+                            <!-- 🔴 À MODIFIER plus tard : Vraie photo -->
+                            <img src="assets/images/avatar-1.jpg" alt="Marie L.">
+                            <div>
+                                <strong>Marie L.</strong>
+                                <span>Coach Bien-être</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- AVIS 2 : Profil "Commerce Local" -->
+                    <div class="testimonial-card">
+                        <div class="testimonial-card__rating">⭐⭐⭐⭐⭐</div>
+                        <blockquote class="testimonial-card__quote">
+                            "Rapide, professionnel et à l'écoute. Le site a été livré 
+                            en 5 jours chrono. Le système de réservation en ligne nous 
+                            fait gagner un temps précieux."
+                        </blockquote>
+                        <div class="testimonial-card__author">
+                            <!-- 🔴 À MODIFIER plus tard : Vraie photo -->
+                            <img src="assets/images/avatar-2.jpg" alt="Pierre M.">
+                            <div>
+                                <strong>Pierre M.</strong>
+                                <span>Gérant, Le Bistrot</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- AVIS 3 : Profil "Artisan/Service" -->
+                    <div class="testimonial-card">
+                        <div class="testimonial-card__rating">⭐⭐⭐⭐⭐</div>
+                        <blockquote class="testimonial-card__quote">
+                            "J'avais un vieux site qui ne servait à rien. Yahya l'a 
+                            complètement refait. Depuis, mes clients me disent qu'ils 
+                            m'ont trouvé sur Google. Merci !"
+                        </blockquote>
+                        <div class="testimonial-card__author">
+                            <!-- 🔴 À MODIFIER plus tard : Vraie photo -->
+                            <img src="assets/images/avatar-3.jpg" alt="Sophie D.">
+                            <div>
+                                <strong>Sophie D.</strong>
+                                <span>Architecte d'intérieur</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- NOTE GOOGLE (Pour crédibilité future) -->
+                <!-- Tu pourras l'activer quand tu auras ta fiche Google My Business -->
+                <!--
+                <div class="testimonials__google">
+                    <a href="#" target="_blank" class="testimonials__google-badge">
+                        <img src="assets/images/google-reviews.png" alt="Google Reviews">
+                        <div>
+                            <strong>5.0/5</strong>
+                            <span>sur Google</span>
+                        </div>
+                    </a>
+                </div>
+                -->
+            </div>
+        </section>
+
+
+        <!--
+        ╔═══════════════════════════════════════════════════════════════╗
+        ║ 📍 À PROPOS                                                    ║
+        ╚═══════════════════════════════════════════════════════════════╝
+        -->
+        <!-- 📍 À PROPOS -->
+        <section class="about" id="apropos">
+            <div class="container about__container">
+                
+                <!-- Ta Photo -->
+                <div class="about__image">
+                    <!-- 🔴 IMPORTANT : Mets ta photo ici -->
+                    <img src="assets/images/photo-profil.jpg" alt="Yahya DIARRA">
+                    
+                    <div class="about__image-badge">
+                        <span>Web</span>
+                        <span>Expert</span>
+                    </div>
+                </div>
+                
+                <!-- Ton Pitch -->
+                <div class="about__content">
+                    <span class="section__tag">À propos de moi</span>
+                    <h2 class="section__title">Qui suis-je ?</h2>
+                    
+                    <p class="about__text about__text--lead">
+                        Je suis <strong>Yahya DIARRA</strong>, développeur web et 
+                        consultant digital pour les entrepreneurs.
+                    </p>
+                    
+                    <p class="about__text">
+                        Mon objectif n'est pas juste de vous faire un "joli site", 
+                        mais de créer un véritable outil commercial qui travaille pour 
+                        vous 24h/24.
+                    </p>
+                    
+                    <p class="about__text">
+                        Je m'occupe de tout : du design à la mise en ligne, en passant 
+                        par le référencement. Vous n'avez rien à gérer techniquement.
+                    </p>
+                    
+                    <!-- Tes Valeurs -->
+                    <div class="about__values">
+                        <div class="about__value">
+                            <i data-lucide="clock"></i>
+                            <span>Respect des délais</span>
+                        </div>
+                        <div class="about__value">
+                            <i data-lucide="message-circle"></i>
+                            <span>Communication claire</span>
+                        </div>
+                        <div class="about__value">
+                            <i data-lucide="heart"></i>
+                            <span>100% Satisfaction</span>
+                        </div>
+                    </div>
+                    
+                    <!-- CTA -->
+                    <a href="#contact" class="btn btn--primary">
+                        <span>Travaillons ensemble</span>
+                        <i data-lucide="arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+
+        <!--
+        ╔═══════════════════════════════════════════════════════════════╗
+        ║ 📍 CTA FINAL                                                   ║
+        ╚═══════════════════════════════════════════════════════════════╝
+        -->
+
+        <!-- 📍 CTA FINAL (Bannière d'appel à l'action) -->
+        <section class="cta-section">
+            <div class="container">
+                <div class="cta-section__content">
+                    <h2>Prêt à booster votre activité ?</h2>
+                    <p>Ne laissez plus vos concurrents prendre vos clients sur Google.</p>
+                    <a href="#contact" class="btn btn--secondary btn--lg">
+                        <i data-lucide="message-circle"></i>
+                        <span>Demander un devis gratuit</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 📍 SECTION CONTACT -->
+        <section class="contact" id="contact">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section__tag">Contact</span>
+                    <h2 class="section__title">Parlons de votre projet</h2>
+                    <p class="section__desc">
+                        Remplissez le formulaire ci-dessous ou contactez-moi directement. 
+                        Réponse garantie sous 24h.
+                    </p>
+                </div>
+                
+                <div class="contact__grid">
+                    
+                    <!-- INFORMATIONS DE CONTACT (Gauche) -->
+                    <div class="contact__info">
+                        <div class="contact__card">
+                            <i data-lucide="mail"></i>
+                            <div>
+                                <strong>Email</strong>
+                                <!-- 🔴 À MODIFIER -->
+                                <a href="mailto:diarrayahya60@gmail.com">diarrayahya60@gmail.com</a>
+                            </div>
+                        </div>
+                        
+                        <div class="contact__card">
+                            <i data-lucide="phone"></i>
+                            <div>
+                                <strong>Téléphone</strong>
+                                <!-- 🔴 À MODIFIER -->
+                                <a href="tel:22370094106">70 09 41 06</a>
+                            </div>
+                        </div>
+                        
+                        <div class="contact__card contact__card--whatsapp">
+                            <i data-lucide="message-circle"></i>
+                            <div>
+                                <strong>WhatsApp</strong>
+                                <!-- 🔴 À MODIFIER (Numéro sans le +) -->
+                                <a href="https://wa.me/22370094106" target="_blank">
+                                    M'écrire sur WhatsApp
+                                </a>
+                            </div>
+                        </div>
+                        
+                        <!-- <div class="contact__social">
+                            <a href="#" aria-label="LinkedIn"><i data-lucide="linkedin"></i></a>
+                            <a href="#" aria-label="Instagram"><i data-lucide="instagram"></i></a>
+                        </div>
+                    </div> -->
+                    
+                    <!-- FORMULAIRE (Droite) -->
+                    <!-- Note : Pour que ce formulaire fonctionne vraiment sans backend, 
+                         tu peux utiliser un service gratuit comme Formspree.io plus tard. -->
+                    <form class="contact__form" action="#" method="POST">
+                        <div class="form__row">
+                            <div class="form__group">
+                                <label for="name">Nom complet *</label>
+                                <input type="text" id="name" name="name" required placeholder="Jean Dupont">
+                            </div>
+                            <div class="form__group">
+                                <label for="email">Email *</label>
+                                <input type="email" id="email" name="email" required placeholder="jean@email.com">
+                            </div>
+                        </div>
+                        
+                        <div class="form__row">
+                            <div class="form__group">
+                                <label for="phone">Téléphone</label>
+                                <input type="tel" id="phone" name="phone" placeholder="06 00 00 00 00">
+                            </div>
+                            <div class="form__group">
+                                <label for="budget">Budget envisagé</label>
+                                <select id="budget" name="budget">
+                                    <option value="">Sélectionner</option>
+                                    <option value="starter">Budget serré (&lt; 500€)</option>
+                                    <option value="business">Confortable (1000-2000€)</option>
+                                    <option value="premium">Premium (&gt; 2000€)</option>
+                                </select>
+                            </div>
+                        </div>
+                        
+                        <div class="form__group">
+                            <label for="project">Décrivez votre projet *</label>
+                            <textarea id="project" name="project" rows="4" required 
+                                      placeholder="Bonjour, je souhaite créer un site pour mon activité de..."></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn btn--primary btn--full">
+                            <span>Envoyer ma demande</span>
+                            <i data-lucide="send"></i>
+                        </button>
+                        
+                        <p class="form__note">
+                            <i data-lucide="shield-check"></i>
+                            Vos données restent confidentielles.
+                        </p>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 📍 FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__content">
+                <div class="footer__brand">
+                    <span class="footer__logo">Yahya DIARRA</span>
+                    <p>Création de sites web professionnels pour entrepreneurs ambitieux.</p>
+                </div>
+                
+                <div class="footer__links">
+                    <a href="#projets">Projets</a>
+                    <a href="#services">Services</a>
+                    <a href="#temoignages">Avis</a>
+                    <a href="#contact">Contact</a>
+                </div>
+                
+                <div class="footer__social">
+                    <a href="#" aria-label="LinkedIn"><i data-lucide="linkedin"></i></a>
+                    <a href="#" aria-label="Instagram"><i data-lucide="instagram"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer__bottom">
+                <p>© 2026 Yahya DIARRA. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Flottant (Toujours visible) -->
+    <!-- 🔴 À MODIFIER -->
+    <!-- WhatsApp Flottant -->
+    <a href="https://wa.me/22370094106?text=Bonjour%20Yahya,%20je%20suis%20interessé%20par%20un%20site" 
+       class="whatsapp-float" target="_blank" aria-label="WhatsApp">
+        <i data-lucide="message-circle"></i>
+        <span>Discuter</span>
+    </a>
+
+    <!-- Scripts -->
+    <script src="assets/js/main.js"></script>
+    <script>lucide.createIcons();</script>
+</body>
+</html>
+

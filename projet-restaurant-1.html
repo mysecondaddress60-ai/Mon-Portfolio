@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Le Gourmet | Haute Gastronomie</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400;1,600&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Montserrat', sans-serif; background-color: #0a0a0a; color: #fff; scroll-behavior: smooth; }
+        .font-serif { font-family: 'Cormorant Garamond', serif; }
+        .hero-bg {
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?w=1600');
+            background-size: cover; background-position: center;
+        }
+        .gold-border { border-color: #c5a059; }
+        .text-gold { color: #c5a059; }
+    </style>
+</head>
+<body>
+    <nav class="p-8 flex justify-between items-center fixed w-full z-50 bg-black/50 backdrop-blur-md border-b border-white/10">
+        <div class="font-serif text-3xl italic tracking-widest text-gold">Le Gourmet</div>
+        <div class="hidden md:flex space-x-10 text-[10px] uppercase tracking-widest font-bold">
+            <a href="#concept" class="hover:text-gold transition">Concept</a>
+            <a href="#menu" class="hover:text-gold transition">La Carte</a>
+            <a href="#contact" class="hover:text-gold transition">Accès</a>
+        </div>
+        <button class="bg-gold-500 border border-gold text-gold px-6 py-2 rounded-full text-xs font-bold uppercase tracking-widest hover:bg-gold hover:text-black transition-all">Réserver</button>
+    </nav>
+
+    <!-- Hero -->
+    <section class="h-screen hero-bg flex flex-col justify-center items-center text-center px-4">
+        <span class="text-gold uppercase tracking-[0.5em] text-[10px] mb-4">Étoilé par la passion</span>
+        <h1 class="font-serif text-6xl md:text-9xl italic mb-8">L'Art de la Terre.</h1>
+        <p class="max-w-xl text-gray-300 font-light leading-loose italic mb-10">Une immersion sensorielle au cœur du terroir, où chaque produit est sélectionné pour sa pureté et son histoire.</p>
+        <div class="w-px h-24 bg-gradient-to-b from-gold to-transparent"></div>
+    </section>
+
+    <!-- Section Concept -->
+    <section id="concept" class="py-32 px-8 max-w-7xl mx-auto grid md:grid-cols-2 gap-20 items-center">
+        <div class="relative">
+            <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?w=800" class="rounded-sm shadow-2xl relative z-10" alt="Cuisine en action">
+            <div class="absolute -top-10 -left-10 w-40 h-40 border border-gold/30 hidden md:block"></div>
+        </div>
+        <div>
+            <h2 class="font-serif text-5xl mb-8 italic">Le Chef Julien Vasseur</h2>
+            <p class="text-gray-400 leading-loose mb-6">Après dix ans passés dans les plus grandes cuisines du monde, le Chef revient à ses racines lyonnaises pour proposer une cuisine de "souvenir" — des saveurs d'enfance revisitées avec la précision de la haute gastronomie.</p>
+            <blockquote class="border-l-2 border-gold pl-6 py-2 italic text-gold/80 mb-8">
+                "La cuisine n'est pas une technique, c'est un langage universel pour transmettre une émotion brute."
+            </blockquote>
+        </div>
+    </section>
+
+    <!-- Section Menu -->
+    <section id="menu" class="py-32 bg-[#0f0f0f]">
+        <div class="max-w-3xl mx-auto px-8">
+            <div class="text-center mb-20">
+                <h2 class="font-serif text-5xl italic mb-4">Signature</h2>
+                <div class="w-20 h-px bg-gold mx-auto"></div>
+            </div>
+            
+            <div class="space-y-12">
+                <div class="flex justify-between items-end border-b border-white/10 pb-4 group hover:border-gold transition">
+                    <div>
+                        <h3 class="text-xl font-serif">L'Omble Chevalier</h3>
+                        <p class="text-xs text-gray-500 italic">Beurre blanc au yuzu, asperges sauvages, huile de verveine</p>
+                    </div>
+                    <span class="text-gold italic">42€</span>
+                </div>
+                <div class="flex justify-between items-end border-b border-white/10 pb-4 group hover:border-gold transition">
+                    <div>
+                        <h3 class="text-xl font-serif">Pigeon de la Drôme</h3>
+                        <p class="text-xs text-gray-500 italic">Rôti sur l'os, jus court truffé, mousseline de céleri</p>
+                    </div>
+                    <span class="text-gold italic">58€</span>
+                </div>
+                <div class="flex justify-between items-end border-b border-white/10 pb-4 group hover:border-gold transition">
+                    <div>
+                        <h3 class="text-xl font-serif">Soufflé Grand Marnier</h3>
+                        <p class="text-xs text-gray-500 italic">Sorbet orange sanguine, zestes confits</p>
+                    </div>
+                    <span class="text-gold italic">24€</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="py-20 px-8 border-t border-white/10 text-center">
+        <div class="grid md:grid-cols-3 gap-12 mb-20">
+            <div>
+                <h4 class="text-gold text-[10px] uppercase tracking-widest mb-6">Adresse</h4>
+                <p class="text-gray-400 text-sm italic">12 Rue des Capucins<br>69001 Lyon, France</p>
+            </div>
+            <div>
+                <h4 class="text-gold text-[10px] uppercase tracking-widest mb-6">Heures</h4>
+                <p class="text-gray-400 text-sm italic">Mardi — Samedi<br>19:30 — 22:30</p>
+            </div>
+            <div>
+                <h4 class="text-gold text-[10px] uppercase tracking-widest mb-6">Contact</h4>
+                <p class="text-gray-400 text-sm italic">04 78 22 11 00<br>reserva@legourmet-lyon.fr</p>
+            </div>
+        </div>
+        <div class="opacity-20 text-[10px] uppercase tracking-[1em]">Le Gourmet — 2025</div>
+    </footer>
+</body>
+</html>

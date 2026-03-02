@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dr. Martin | Dentisterie Numérique & Esthétique</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; background-color: #ffffff; color: #1e293b; scroll-behavior: smooth; }
+        .tech-card { transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1); }
+        .tech-card:hover { transform: translateY(-8px); border-color: #3b82f6; box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1); }
+        .glass-nav { background: rgba(255, 255, 255, 0.8); backdrop-filter: blur(12px); }
+        .image-fallback { background: #f1f5f9; display: flex; items-center; justify-content: center; }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <header class="p-6 fixed top-0 w-full glass-nav z-50 border-b border-slate-100">
+        <div class="max-w-7xl mx-auto flex justify-between items-center">
+            <div class="flex items-center gap-2">
+                <div class="w-8 h-8 bg-blue-600 rounded-lg flex items-center justify-center text-white font-bold">M</div>
+                <div class="font-bold text-xl tracking-tight text-slate-900 uppercase">Dr. Martin</div>
+            </div>
+            <nav class="hidden md:flex space-x-10 text-sm font-semibold text-slate-600">
+                <a href="#services" class="hover:text-blue-600 transition">Expertises</a>
+                <a href="#tech" class="hover:text-blue-600 transition">Technologie</a>
+                <a href="#cabinet" class="hover:text-blue-600 transition">Le Cabinet</a>
+                <a href="#faq" class="hover:text-blue-600 transition">FAQ</a>
+            </nav>
+            <div class="flex items-center gap-4">
+                <a href="tel:0478000000" class="hidden lg:block text-sm font-bold text-slate-900">04 78 00 00 00</a>
+                <a href="#" class="bg-blue-600 text-white px-6 py-2.5 rounded-full text-sm font-bold shadow-lg shadow-blue-200 hover:bg-blue-700 transition">Prendre RDV</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <main class="pt-32 pb-20 px-6 max-w-7xl mx-auto">
+        <div class="grid md:grid-cols-2 gap-16 items-center mb-32">
+            <div>
+                <span class="inline-flex items-center gap-2 bg-blue-50 text-blue-700 px-4 py-1.5 rounded-full text-[10px] font-bold uppercase tracking-widest mb-6">
+                    <span class="w-2 h-2 bg-blue-600 rounded-full animate-pulse"></span>
+                    Nouveaux standards de soins
+                </span>
+                <h1 class="text-5xl md:text-7xl font-bold mb-8 leading-[1.1] text-slate-900">
+                    L'excellence dentaire par la <span class="text-blue-600">technologie.</span>
+                </h1>
+                <p class="text-slate-500 text-lg mb-10 leading-relaxed max-w-lg">
+                    Bienvenue dans un espace dédié à votre santé bucco-dentaire. Entre expertise clinique et innovation numérique, nous redéfinissons l'expérience du soin dentaire.
+                </p>
+                <div class="flex flex-wrap items-center gap-6">
+                    <button class="bg-slate-900 text-white px-8 py-4 rounded-2xl font-bold hover:bg-slate-800 transition shadow-xl">Découvrir le cabinet</button>
+                    <div class="flex flex-col">
+                        <div class="flex -space-x-3 mb-1">
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&h=100&fit=crop" class="w-10 h-10 rounded-full border-2 border-white object-cover" onerror="this.src='https://ui-avatars.com/api/?name=User+1'">
+                            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&h=100&fit=crop" class="w-10 h-10 rounded-full border-2 border-white object-cover" onerror="this.src='https://ui-avatars.com/api/?name=User+2'">
+                            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=100&h=100&fit=crop" class="w-10 h-10 rounded-full border-2 border-white object-cover" onerror="this.src='https://ui-avatars.com/api/?name=User+3'">
+                        </div>
+                        <span class="text-[11px] font-bold text-slate-400 uppercase tracking-tighter">4.9/5 sur Google Reviews</span>
+                    </div>
+                </div>
+            </div>
+            <div class="relative">
+                <div class="absolute -inset-4 bg-blue-100/50 rounded-[3rem] -rotate-2"></div>
+                <div class="relative rounded-[2.5rem] overflow-hidden shadow-2xl h-[550px]">
+                    <img src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?w=800&q=80" 
+                         class="w-full h-full object-cover" 
+                         alt="Cabinet dentaire moderne"
+                         onerror="this.parentElement.innerHTML='<div class=\'w-full h-full image-fallback text-slate-300\'>[Image du Cabinet]</div>'">
+                </div>
+                <!-- Badge flottant -->
+                <div class="absolute -bottom-6 -left-6 bg-white p-6 rounded-2xl shadow-xl border border-slate-100 hidden sm:block">
+                    <div class="text-3xl font-bold text-blue-600">15+</div>
+                    <div class="text-[10px] font-bold text-slate-400 uppercase tracking-widest">Ans d'expérience</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Expertise Section -->
+        <section id="services" class="py-20 border-t border-slate-100">
+            <div class="text-center max-w-2xl mx-auto mb-20">
+                <h2 class="text-3xl font-bold mb-4 text-slate-900">Une approche spécialisée</h2>
+                <p class="text-slate-500">Nous couvrons l'intégralité des besoins dentaires, de la prévention aux reconstructions complexes.</p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="p-10 bg-white rounded-3xl border border-slate-100 tech-card">
+                    <div class="w-14 h-14 bg-blue-50 text-blue-600 rounded-2xl flex items-center justify-center mb-8 text-2xl">🔬</div>
+                    <h3 class="text-xl font-bold mb-4">Implantologie Digitale</h3>
+                    <p class="text-sm text-slate-500 leading-relaxed mb-6">Planification 3D pour une pose d'implants d'une précision millimétrique, réduisant le temps de cicatrisation.</p>
+                    <ul class="text-[11px] font-bold text-blue-600 uppercase tracking-wider space-y-2">
+                        <li>• Scanner intra-oral</li>
+                        <li>• Chirurgie guidée</li>
+                    </ul>
+                </div>
+                <div class="p-10 bg-white rounded-3xl border border-slate-100 tech-card">
+                    <div class="w-14 h-14 bg-blue-50 text-blue-600 rounded-2xl flex items-center justify-center mb-8 text-2xl">✨</div>
+                    <h3 class="text-xl font-bold mb-4">Esthétique Avancée</h3>
+                    <p class="text-sm text-slate-500 leading-relaxed mb-6">Redessinez votre sourire avec nos solutions de facettes en céramique et nos protocoles de blanchiment.</p>
+                    <ul class="text-[11px] font-bold text-blue-600 uppercase tracking-wider space-y-2">
+                        <li>• Digital Smile Design</li>
+                        <li>• Facettes E-max</li>
+                    </ul>
+                </div>
+                <div class="p-10 bg-white rounded-3xl border border-slate-100 tech-card">
+                    <div class="w-14 h-14 bg-blue-50 text-blue-600 rounded-2xl flex items-center justify-center mb-8 text-2xl">🦷</div>
+                    <h3 class="text-xl font-bold mb-4">Omnipratique</h3>
+                    <p class="text-sm text-slate-500 leading-relaxed mb-6">Soins conservateurs, bilans parodontaux et détartrages guidés pour une santé durable.</p>
+                    <ul class="text-[11px] font-bold text-blue-600 uppercase tracking-wider space-y-2">
+                        <li>• Prophylaxie</li>
+                        <li>• Traitement Laser</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Technology Banner -->
+        <section id="tech" class="my-32 bg-slate-900 rounded-[3rem] overflow-hidden relative">
+            <div class="grid md:grid-cols-2 items-center">
+                <div class="p-12 md:p-20 text-white">
+                    <h2 class="text-4xl font-bold mb-8">Plateau Technique de Pointe</h2>
+                    <p class="text-slate-400 mb-10 leading-relaxed">Nous investissons continuellement dans les technologies les plus sûres pour garantir votre confort et la pérennité de vos soins.</p>
+                    <div class="space-y-6">
+                        <div class="flex items-start gap-4">
+                            <div class="w-10 h-10 rounded-full bg-blue-600/20 flex items-center justify-center border border-blue-600/30 text-blue-400">✓</div>
+                            <div>
+                                <h4 class="font-bold">Radiologie 3D (Cone Beam)</h4>
+                                <p class="text-xs text-slate-500">Vision exhaustive des structures osseuses.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-4">
+                            <div class="w-10 h-10 rounded-full bg-blue-600/20 flex items-center justify-center border border-blue-600/30 text-blue-400">✓</div>
+                            <div>
+                                <h4 class="font-bold">Empreinte Optique</h4>
+                                <p class="text-xs text-slate-500">Fini les pâtes désagréables en bouche.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="h-full min-h-[400px]">
+                    <img src="https://images.unsplash.com/photo-1606811971618-4486d14f3f99?w=800&q=80" 
+                         class="w-full h-full object-cover" 
+                         alt="Matériel dentaire high-tech"
+                         onerror="this.parentElement.innerHTML='<div class=\'w-full h-full image-fallback bg-slate-800 text-slate-600\'>[Image Technologie]</div>'">
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Quick View -->
+        <section id="faq" class="py-20 max-w-3xl mx-auto">
+            <h2 class="text-3xl font-bold mb-12 text-center">Questions Fréquentes</h2>
+            <div class="space-y-4">
+                <details class="group p-6 bg-slate-50 rounded-2xl cursor-pointer">
+                    <summary class="font-bold list-none flex justify-between items-center">
+                        Comment se passe le premier rendez-vous ?
+                        <span class="text-blue-600 group-open:rotate-180 transition">+</span>
+                    </summary>
+                    <p class="mt-4 text-sm text-slate-500 leading-relaxed italic">Il s'agit d'un bilan complet incluant un examen clinique, des radiographies si nécessaire, et une discussion sur vos attentes.</p>
+                </details>
+                <details class="group p-6 bg-slate-50 rounded-2xl cursor-pointer">
+                    <summary class="font-bold list-none flex justify-between items-center">
+                        Acceptez-vous la carte vitale ?
+                        <span class="text-blue-600 group-open:rotate-180 transition">+</span>
+                    </summary>
+                    <p class="mt-4 text-sm text-slate-500 leading-relaxed italic">Oui, le cabinet est conventionné et équipé pour la télétransmission via carte vitale.</p>
+                </details>
+            </div>
+        </section>
+
+        <!-- Urgence -->
+        <section class="mt-20 bg-blue-600 rounded-[3rem] p-12 text-white flex flex-col md:flex-row justify-between items-center shadow-2xl shadow-blue-200">
+            <div class="text-center md:text-left">
+                <h2 class="text-3xl font-bold mb-4 italic">Besoin d'un rendez-vous rapide ?</h2>
+                <p class="opacity-80">Nos secrétaires vous répondent du lundi au vendredi.</p>
+            </div>
+            <div class="mt-8 md:mt-0 flex flex-col sm:flex-row items-center gap-4">
+                <div class="bg-white/10 backdrop-blur-md p-4 rounded-2xl border border-white/20">
+                    <span class="block text-[10px] uppercase font-bold opacity-60">Ligne directe</span>
+                    <span class="text-2xl font-bold">04 78 00 00 00</span>
+                </div>
+                <button class="bg-white text-blue-600 px-8 py-5 rounded-2xl font-bold shadow-xl hover:bg-blue-50 transition">Prendre RDV en ligne</button>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-slate-50 py-20 px-6 border-t border-slate-200 mt-32">
+        <div class="max-w-7xl mx-auto grid md:grid-cols-4 gap-12 mb-16">
+            <div class="col-span-2">
+                <div class="font-bold text-xl text-blue-600 mb-6 uppercase tracking-widest">Dr. Martin</div>
+                <p class="text-slate-400 text-sm max-w-xs leading-relaxed">Expertise en implantologie et réhabilitation globale. Cabinet équipé des dernières technologies numériques pour votre confort.</p>
+            </div>
+            <div>
+                <h4 class="font-bold mb-6 text-slate-900">Horaires</h4>
+                <ul class="text-sm text-slate-500 space-y-2">
+                    <li>Lun - Ven : 09:00 — 19:00</li>
+                    <li>Samedi : 09:00 — 12:00</li>
+                    <li>Dimanche : Fermé</li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="font-bold mb-6 text-slate-900">Accès</h4>
+                <p class="text-sm text-slate-500">14 Avenue des Sciences<br>69000 Lyon<br>Parking disponible</p>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-6 text-[10px] text-slate-400 font-bold uppercase tracking-[0.2em]">
+            <p>© 2026 Cabinet Dr. Martin — Tous droits réservés.</p>
+            <div class="flex space-x-8">
+                <a href="#" class="hover:text-blue-600">Mentions Légales</a>
+                <a href="#" class="hover:text-blue-600">Confidentialité</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

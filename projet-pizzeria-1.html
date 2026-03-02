@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pizzeria Napoli | Authentique & Digital</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,700&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; background-color: #fffaf5; }
+        .font-serif { font-family: 'Playfair Display', serif; }
+        .pizza-card { transition: all 0.3s ease; border: 1px solid transparent; }
+        .pizza-card:hover { border-color: #e53e3e; transform: translateY(-5px); }
+        .badge-hot { animation: pulse 2s infinite; }
+        @keyframes pulse { 0% { opacity: 1; } 50% { opacity: 0.5; } 100% { opacity: 1; } }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="flex justify-between items-center p-6 md:px-12 bg-white/80 backdrop-blur-md sticky top-0 z-50">
+        <div class="text-2xl font-black text-red-600 tracking-tighter">NAPOLI<span class="text-yellow-500">.</span></div>
+        <div class="hidden md:flex space-x-8 text-sm font-bold uppercase tracking-widest text-gray-600">
+            <a href="#" class="text-red-600">Le Menu</a>
+            <a href="#" class="hover:text-red-600 transition">L'Histoire</a>
+            <a href="#" class="hover:text-red-600 transition">Contact</a>
+        </div>
+        <div class="bg-red-600 text-white px-5 py-2 rounded-full text-xs font-bold flex items-center gap-2 cursor-pointer hover:bg-red-700 transition">
+            <span>PANIER</span>
+            <span class="bg-white text-red-600 rounded-full w-5 h-5 flex items-center justify-center text-[10px]">2</span>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="relative h-[75vh] flex items-center justify-center overflow-hidden">
+        <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&q=80&w=2000" class="absolute inset-0 w-full h-full object-cover" alt="[Image d'une pizza napolitaine sortant du four]">
+        <div class="absolute inset-0 bg-black/40"></div>
+        <div class="relative z-10 text-center text-white px-4">
+            <span class="bg-yellow-500 text-black px-4 py-1 rounded-full text-[10px] font-black uppercase tracking-[0.3em] mb-6 inline-block">Tradition Napolitaine</span>
+            <h1 class="text-6xl md:text-8xl font-serif italic mb-6">Le goût de l'Italie,<br>chez vous.</h1>
+            <p class="text-lg md:text-xl max-w-xl mx-auto mb-10 opacity-90 font-light">Commandez vos pizzas préférées en moins de 2 minutes. Pâte levée 48h et ingrédients frais importés.</p>
+            <a href="#menu" class="bg-red-600 hover:bg-red-700 text-white px-10 py-5 rounded-xl font-bold transition-all inline-block shadow-2xl shadow-red-900/40">Voir la carte</a>
+        </div>
+    </header>
+
+    <!-- Menu Grid -->
+    <section id="menu" class="py-24 px-6 max-w-7xl mx-auto">
+        <div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-6">
+            <div>
+                <h2 class="text-4xl md:text-5xl font-bold tracking-tight">Nos Best-Sellers</h2>
+                <p class="text-gray-500 mt-3 text-lg">Les recettes qui font vibrer nos clients.</p>
+            </div>
+            <div class="flex gap-3">
+                <button class="px-6 py-3 bg-red-100 text-red-600 rounded-xl text-xs font-bold uppercase tracking-widest">Classiques</button>
+                <button class="px-6 py-3 bg-gray-100 text-gray-500 rounded-xl text-xs font-bold uppercase tracking-widest hover:bg-gray-200 transition">Spéciales</button>
+            </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+            <!-- Pizza 1 -->
+            <div class="bg-white rounded-[2.5rem] p-5 pizza-card shadow-xl shadow-orange-900/5">
+                <div class="relative rounded-[2rem] overflow-hidden mb-6 aspect-square shadow-inner">
+                    <img src="https://tse3.mm.bing.net/th/id/OIP.ForeLsl1633U4biI_EV4dQHaHa?w=900&h=900&rs=1&pid=ImgDetMain&o=7&rm=3" class="w-full h-full object-cover" alt="[Image d'une pizza Margherita]">
+                    <div class="absolute top-5 left-5 bg-red-600 text-white text-[10px] font-black px-4 py-1.5 rounded-full badge-hot uppercase tracking-widest">Populaire</div>
+                </div>
+                <div class="flex justify-between items-start mb-3 px-2">
+                    <h3 class="text-2xl font-bold tracking-tight">Margherita D.O.P</h3>
+                    <span class="text-red-600 font-bold text-xl">12,50€</span>
+                </div>
+                <p class="text-gray-400 text-sm leading-relaxed mb-8 px-2 font-medium">Tomates San Marzano, Mozzarella di Bufala, Basilic frais, Huile d'olive extra vierge.</p>
+                <button class="w-full py-5 bg-gray-900 text-white rounded-2xl text-sm font-bold hover:bg-red-600 transition-all shadow-lg shadow-gray-900/10">Ajouter au panier</button>
+            </div>
+
+            <!-- Pizza 2 -->
+            <div class="bg-white rounded-[2.5rem] p-5 pizza-card shadow-xl shadow-orange-900/5">
+                <div class="relative rounded-[2rem] overflow-hidden mb-6 aspect-square">
+                    <img src="https://tse1.mm.bing.net/th/id/OIP.8BhmF4_wWOoRyx3Pm3xjhgHaEK?rs=1&pid=ImgDetMain&o=7&rm=3" class="w-full h-full object-cover" alt="[Image d'une pizza au salami piquant]">
+                </div>
+                <div class="flex justify-between items-start mb-3 px-2">
+                    <h3 class="text-2xl font-bold tracking-tight">Diavola Spicy</h3>
+                    <span class="text-red-600 font-bold text-xl">14,50€</span>
+                </div>
+                <p class="text-gray-400 text-sm leading-relaxed mb-8 px-2 font-medium">Salami piquant, N'duja calabraise, Mozzarella, Olives noires, Piments frais.</p>
+                <button class="w-full py-5 bg-gray-900 text-white rounded-2xl text-sm font-bold hover:bg-red-600 transition-all shadow-lg shadow-gray-900/10">Ajouter au panier</button>
+            </div>
+
+            <!-- Pizza 3 -->
+            <div class="bg-white rounded-[2.5rem] p-5 pizza-card shadow-xl shadow-orange-900/5">
+                <div class="relative rounded-[2rem] overflow-hidden mb-6 aspect-square">
+                    <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&q=80&w=800" class="w-full h-full object-cover" alt="[Image d'une pizza à la truffe]">
+                </div>
+                <div class="flex justify-between items-start mb-3 px-2">
+                    <h3 class="text-2xl font-bold tracking-tight">Tartufo Lux</h3>
+                    <span class="text-red-600 font-bold text-xl">17,00€</span>
+                </div>
+                <p class="text-gray-400 text-sm leading-relaxed mb-8 px-2 font-medium">Crème de truffe blanche, Champignons, Ricotta, Huile de truffe, Persillade.</p>
+                <button class="w-full py-5 bg-gray-900 text-white rounded-2xl text-sm font-bold hover:bg-red-600 transition-all shadow-lg shadow-gray-900/10">Ajouter au panier</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- App CTA -->
+    <section class="bg-red-600 py-24 px-6 overflow-hidden relative">
+        <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-center gap-16 relative z-10">
+            <div class="text-white flex-1">
+                <h2 class="text-5xl md:text-6xl font-bold mb-8 tracking-tighter leading-none">Gagnez du temps,<br><span class="text-yellow-400">mangez chaud.</span></h2>
+                <p class="text-red-100 mb-12 text-lg leading-relaxed max-w-lg">Notre nouveau système de commande en ligne réduit le temps d'attente de 30% en moyenne. Prêt à emporter ou livré chez vous en un clic.</p>
+                <div class="flex flex-wrap gap-4">
+                    <div class="bg-black p-4 px-6 rounded-2xl flex items-center gap-4 cursor-pointer hover:bg-zinc-900 transition shadow-2xl">
+                        <svg class="w-8 h-8 text-white" fill="currentColor" viewBox="0 0 24 24"><path d="M17.05 20.28c-.96.95-2.12 1.44-3.41 1.44-1.23 0-2.31-.41-3.21-1.23-.88-.8-1.92-1.2-3.13-1.2-1.25 0-2.33.43-3.23 1.28-.88.82-1.93 1.23-3.13 1.23-1.29 0-2.45-.49-3.41-1.44C1.65 19.34 1.16 18.21 1.16 16.92c0-1.23.41-2.31 1.23-3.21.8-.88 1.2-1.92 1.2-3.13 0-1.25-.43-2.33-1.28-3.23C2.49 6.47 2.08 5.42 2.08 4.13c0-1.29.49-2.45 1.44-3.41C4.48-.24 5.61-.73 6.9-.73c1.23 0 2.31.41 3.21 1.23.88.8 1.92 1.2 3.13 1.2 1.25 0 2.33-.43 3.23-1.28C17.33-.4 18.38-.81 19.67-.81c1.29 0 2.45.49 3.41 1.44.95.96 1.44 2.12 1.44 3.41 0 1.23-.41 2.31-1.23 3.21-.8.88-1.2 1.92-1.2 3.13 0 1.25.43 2.33 1.28 3.23.82.88 1.23 1.93 1.23 3.13 0 1.29-.49 2.45-1.44 3.41z"/></svg>
+                        <div>
+                            <div class="text-[8px] uppercase font-bold opacity-60 tracking-widest">Disponible sur</div>
+                            <div class="text-sm font-black">App Store</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="flex-1 relative">
+                <div class="bg-yellow-400 w-96 h-96 rounded-full absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 blur-[100px] opacity-30"></div>
+                <img src="https://images.unsplash.com/photo-1528137871618-79d2761e3fd5?auto=format&fit=crop&q=80&w=600" class="relative z-10 rounded-[3rem] shadow-[0_50px_100px_-20px_rgba(0,0,0,0.5)] rotate-3 border-4 border-white/20" alt="[Aperçu de l'application mobile]">
+            </div>
+        </div>
+    </header>
+
+    <footer class="py-16 text-center">
+        <div class="text-2xl font-black text-red-600 tracking-tighter mb-6">NAPOLI<span class="text-yellow-500">.</span></div>
+        <p class="text-[10px] text-gray-400 font-bold uppercase tracking-[0.4em]">© 2025 Pizzeria Napoli • Fait avec passion et farine 00</p>
+    </footer>
+</body>
+</html>
